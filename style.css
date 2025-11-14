@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #fff;
+}
+
+.fundo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.video_fundo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+header nav {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 10;
+}
+
+.logo {
+  width: 60px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav ul li a:hover {
+  color: #ffcc66;
+}
+
+.box {
+  width: 100%;
+  height: 100vh; /* altura total da tela */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: rgba(50, 50, 50, 0.6);
+  border-radius: 12px;
+}
+
+.box h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #ffcc66;
+}
+
+.box p {
+  font-size: 18px;
+  max-width: 600px;
+  line-height: 1.4;
+}
+.brand-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  height: 100vh;
+  background: rgba(50, 50, 50, 0.6);
+  border-radius: 12px;
+  gap: 15px;
+}
+
+.logo-box {
+  width: 80px;
+}
+
+.nome-box {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffcc66;
+}
+

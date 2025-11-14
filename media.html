@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Usando @media CSS</title>
+        <style>
+            .tablet, .celular {
+                display: none;
+            }
+            body {
+            background-color: #c20505;
+        }
+        @media only screen and (max-width:768px) {
+            body {
+                background-color: #a85fca;
+            }
+            .tablet {
+                display: block;
+            }
+            .computador {
+                display: none;
+            }
+        }
+        @media screen and (max-width: 320px) {
+            body{
+                background-color: rgb(47, 47, 231);
+            }
+            .celular {
+                display: block;
+            }
+            .computador {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>@media CSS</h1>
+    <h2>Tela Padrão a cor do fundo é #4a1ab9</h2>
+    <p class="tablet">Tela de tablet tamanho 768px largura</p>
+    <p class="celular">Tela de Smartphone tamanho minimo 320px</p>
+    <p class="computador">Tela padrão grande maior que 768px</p>
+</body>
+</html>
